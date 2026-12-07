@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f1014;
+    color: #ffffff;
+}
+
+header {
+    background: linear-gradient(90deg, #090b13 0%, #141b29 100%);
+    border-bottom: 1px solid #252b3b;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    border-radius: 10px;
+}
+
+.logo1 img {
+    height: 80px;
+    width: 200px;
+    position: relative;
+    left: 1383px;
+    border-radius: 25px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 15vh;
+}
+
+nav ul li {
+    padding: 0px 15px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #e1e6f0;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.2s ease;
+}
+
+nav ul li a:hover {
+    color: #3586ff;
+    font-weight: bold;
+}
+
+.search {
+    position: relative;
+    margin-left: 40px;
+    border-radius: 3px;
+}
+
+input {
+    height: 40px;
+    width: 250px;
+    text-align: center;
+    border-radius: 20px;
+    border: 2px solid #2c3549;
+    background-color: #192133;
+    color: #ffffff;
+    outline: none;
+}
+
+input::placeholder {
+    color: #8f98b2;
+}
+
+.btn {
+    position: relative;
+    left: 7px;
+}
+
+.btn button {
+    height: 37px;
+    width: 90px;
+    border-radius: 20px;
+    border: none;
+    background: linear-gradient(135deg, #0057e7, #2b86ff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn button:hover {
+    background: linear-gradient(135deg, #0044b8, #1a73e8);
+}
+
+.btn1 {
+    height: 0;
+}
+
+.btn1 button {
+    border: 2px solid #ffcc00;
+    width: 150px;
+    height: 48px;
+    background: linear-gradient(90deg, #1b2845 0%, #274060 100%);
+    border-radius: 25px;
+    position: relative;
+    left: 1083px;
+    bottom: 88px;
+    cursor: pointer;
+}
+
+.btn1 button a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffcc00;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin: 25px 0 10px 0;
+    font-size: 32px;
+    letter-spacing: 0.5px;
+}
+
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.box {
+    background-color: #16181f;
+    color: #3586ff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    flex: 1;
+    border: 1px solid #252936;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    font-size: 20px;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    border-color: #3586ff;
+}
+
+.box1 {
+    background-color: #1e222d;
+    color: #b8c2d8;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+
+.table-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    overflow-x: auto;
+}
+
+.table-container h2 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    border-left: 4px solid #3586ff;
+    padding-left: 10px;
+}
+
+.course-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #16181f;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.course-table thead tr {
+    background: linear-gradient(90deg, #0047ab 0%, #1c64f2 100%);
+    color: #ffffff;
+    text-align: left;
+}
+
+.course-table th,
+.course-table td {
+    padding: 14px 18px;
+    font-size: 14px;
+    border-bottom: 1px solid #252936;
+}
+
+.course-table tbody tr:nth-child(even) {
+    background-color: #1b1e28;
+}
+
+.course-table tbody tr:hover {
+    background-color: #242938;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.badge.sports {
+    background-color: rgba(25, 118, 210, 0.2);
+    color: #64b5f6;
+}
+
+.badge.tv {
+    background-color: rgba(156, 39, 176, 0.2);
+    color: #ce93d8;
+}
+
+.badge.specials {
+    background-color: rgba(255, 193, 7, 0.2);
+    color: #ffd54f;
+}
+
+.badge.movies {
+    background-color: rgba(245, 124, 0, 0.2);
+    color: #ffb74d;
+}
+
+.price-free {
+    color: #4caf50;
+    font-weight: bold;
+}
+
+
+.btn-enroll {
+    background: linear-gradient(135deg, #0057e7, #2b86ff);
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
+
+.btn-enroll:hover {
+    opacity: 0.85;
+}
+
+footer {
+    background-color: #090b13;
+    color: #8f98b2;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid #252b3b;
+}
